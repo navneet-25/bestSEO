@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #13ece5;
+  --color-secondary: #f8c8dc;
+  --color-background-light: #f6f8f8;
+  --color-background-dark: #102221;
+  --color-accent-teal: #4c9a97;
+  --color-navy-deep: #102221;
+  --color-rose-soft: #fdf2f2;
+  --color-brand-pink: #d6275e;
+  --color-brand-pink-light: #f8c8dc;
+  --color-custom-grey-light: #f8f9fa;
+  --color-custom-grey-dark: #e9ecef;
+  
+  --font-display: var(--font-inter);
+  
+  --radius-lg: 0.5rem; /* 8px */
+  --radius-xl: 0.75rem; /* 12px */
+}
+
+/* 
+  Ensuring dark mode works with class strategy if needed, 
+  but v4 defaults to media query. Use standard CSS if manual toggle required.
+*/
